@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "id": "zh",
+      "name": "中文维基词典",
+      "version": 1,
+      "sha256": "3598a7d5e9c9623ca188f91cbed3818174ffddff4be01976141c22ddf473ca3f",
+      "url": "packs/zh.sqlite.xz",
+      "downloadBytes": 8025620,
+      "sqliteBytes": 27136000
+    }
+  ]
+}
