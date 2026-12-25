@@ -9,6 +9,24 @@
       "url": "packs/zh.sqlite.xz",
       "downloadBytes": 8025620,
       "sqliteBytes": 27136000
+    },
+    {
+      "id": "ja-zh-tomoshi",
+      "name": "日汉词典",
+      "version": 1,
+      "url": "packs/ja-zh-tomoshi.sqlite.xz",
+      "downloadBytes": 11278756,
+      "sqliteBytes": 45854720,
+      "sha256": "e8ccab4a00b383004902f17fc8f401ef6854691993867b60935f4f49c08c7a02"
+    },
+    {
+      "id": "en-zh-ecdict",
+      "name": "英汉词典",
+      "version": 3,
+      "url": "packs/en-zh-ecdict.sqlite.xz",
+      "downloadBytes": 26195720,
+      "sqliteBytes": 89927680,
+      "sha256": "390618a0bba04c334c3a4f7c42501ca43c7935cb3fcea911a526fafdfcbc0757"
     }
   ]
 }
