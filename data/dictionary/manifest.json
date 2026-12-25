@@ -13,11 +13,11 @@
     {
       "id": "ja-zh-tomoshi",
       "name": "日汉词典",
-      "version": 1,
+      "version": 2,
       "url": "packs/ja-zh-tomoshi.sqlite.xz",
-      "downloadBytes": 11278756,
+      "downloadBytes": 11279440,
       "sqliteBytes": 45854720,
-      "sha256": "e8ccab4a00b383004902f17fc8f401ef6854691993867b60935f4f49c08c7a02"
+      "sha256": "ea2c691df5a748f3b956cc9a79b4b05df0a28a14b692cf0d94294bfbd1bcd0ea"
     },
     {
       "id": "en-zh-ecdict",
