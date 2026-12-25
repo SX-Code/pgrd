@@ -27,6 +27,26 @@
       "downloadBytes": 26195720,
       "sqliteBytes": 89927680,
       "sha256": "390618a0bba04c334c3a4f7c42501ca43c7935cb3fcea911a526fafdfcbc0757"
+    },
+    {
+      "id": "en-zh-ecdict-full",
+      "name": "英汉词典（完整版）",
+      "version": 1,
+      "parts": [
+        {
+          "url": "packs/en-zh-ecdict-full.sqlite.xz.001",
+          "downloadBytes": 60000000,
+          "sha256": "1444185b1187c466d92b08941542e39f0e11317e7a0eb2510155724a5cab8b26"
+        },
+        {
+          "url": "packs/en-zh-ecdict-full.sqlite.xz.002",
+          "downloadBytes": 50032940,
+          "sha256": "14f619aaebdd73eb6d48b773116eb2e005d1df8c5351078676c9df1aa880418b"
+        }
+      ],
+      "downloadBytes": 110032940,
+      "sqliteBytes": 403431424,
+      "sha256": "f8cbbbdd7ee641a074cad3ea0f15362cc9341ccf4f2958b4ea82af050e1c6dda"
     }
   ]
 }
